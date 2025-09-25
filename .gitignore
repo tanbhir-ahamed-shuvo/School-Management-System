@@ -1,0 +1,20 @@
+.env
+
+# Virtual environment
+venv/
+/venv/
+
+# Python generated files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Other common files to ignore
+.idea/
+.vscode/
